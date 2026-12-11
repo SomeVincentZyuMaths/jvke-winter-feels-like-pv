@@ -9,3 +9,5 @@
 !/src/**/*.glsl
 !/docs/bilibili-preview.png
 !/docs/covers/*.jpg
+!/docs/preview/*.webp
+!/docs/platforms/*.svg

@@ -60,6 +60,10 @@ JVKE《this is what winter feels like》冬日编曲谱。V6.3 为 1920 × 1080�
 
 把成片停在 **02:29.15**。此时低音区同时按着 **F♯2、F♯3**（MIDI 42、54），高音区按着 **C♯4**（MIDI 61）。三音都从约 02:28.945 持续到 02:29.199。对照两行音条和右下角的小键盘，可以看到同一个和弦的三个音如何跨行显示并同时亮起。
 
+![02:29.15，高低音区三根音条同时经过金色播放线](docs/preview/piano-roll.webp)
+
+<img src="docs/preview/keyboard.webp" width="580" alt="同一时刻，键盘上的三个对应琴键亮起">
+
 | 采用公开钢琴谱的成片区间 | 音符数 |
 | --- | ---: |
 | 00:18.72–01:18.86 | 468 |
@@ -68,6 +72,22 @@ JVKE《this is what winter feels like》冬日编曲谱。V6.3 为 1920 × 1080�
 | 02:43.74–02:48.52 | 70 |
 | 02:53.72–03:08.34 | 24 |
 | **合计** | **1,007** |
+
+## 看清快唱、频谱与节拍
+
+**01:48.00 · 同一个词在两处出现。** 上方歌词用暖色突出正在唱的 *on*。在人声谱里顺着金色播放线向右看，后面的 *the* 和 *phone* 已经出现。读快唱时可以先看两行错开的词，再看它们上方的人声音高曲线。
+
+| 双语逐词高亮 | 人声谱上的单词与音高 |
+| :---: | :---: |
+| ![双语歌词中高亮的 on](docs/preview/bilingual-lyrics.webp) | ![播放线两侧提前出现的英文词](docs/preview/vocal-words.webp) |
+
+**02:29.15 · 频率和节拍可以分开看。** 下图的 192 根柱子从左到右覆盖 20 Hz 到 20 kHz，柱高随各频带的能量变化。节拍器的四枚刻点则随拍点轮流点亮，菱形代表小节第一拍。
+
+![02:29.15 的全频段混音频谱](docs/preview/mix-spectrum.webp)
+
+<img src="docs/preview/metronome.webp" width="440" alt="115 BPM 摆锤、四枚拍点与 4/4 拍号">
+
+这些局部图均从 V6.4 场景以 3840 × 2160 重新绘制，再按声部布局取景。恢复素材后，在仓库根目录运行 `uv run --python 3.12 src/v6.4/render_details.py` 即可重建六张图。[细节图渲染脚本](src/v6.4/render_details.py)
 
 ## 恢复与制作
 
@@ -85,5 +105,11 @@ uv run --python 3.12 src/v6.3/covers.py
 
 歌曲、录音、词曲、中文译词、原始封面美术及第三方扒谱的版权归各自原作者或权利人所有。备份仅用于项目留存与恢复。
 
-- 原唱 JVKE。随附歌词署名作词 JVKE、ZVC，作曲 ZVC、Jake Lawson，中文译词「她曾踏月而去」。[YouTube 原曲](https://www.youtube.com/watch?v=beSO_-Xn3vs) · [Spotify](https://open.spotify.com/track/1TbxAY9cb9MbvTifjcvSkJ) · [Apple Music](https://music.apple.com/us/song/1724478152) · [网易云音乐](https://music.163.com/song?id=2116728806)
+- 原唱 JVKE。随附歌词署名作词 JVKE、ZVC，作曲 ZVC、Jake Lawson，中文译词「她曾踏月而去」。
+
+  <a href="https://www.youtube.com/watch?v=beSO_-Xn3vs"><img src="docs/platforms/youtube.svg" width="22" height="22" align="absmiddle" alt=""> YouTube 原曲</a> ·
+  <a href="https://open.spotify.com/track/1TbxAY9cb9MbvTifjcvSkJ"><img src="docs/platforms/spotify.svg" width="18" height="18" align="absmiddle" alt=""> Spotify</a> ·
+  <a href="https://music.apple.com/us/song/1724478152"><img src="docs/platforms/applemusic.svg" width="18" height="18" align="absmiddle" alt=""> Apple Music</a> ·
+  <a href="https://music.163.com/song?id=2116728806"><img src="docs/platforms/neteasecloudmusic.svg" width="19" height="19" align="absmiddle" alt=""> 网易云音乐</a>
+
 - 钢琴改编谱由 PianoBlox Sheets 发布，个人编谱者未署名。项目使用 Hard 版公开逐音 JSON，与录音对齐的五段采用 1,007 个谱音；其余区段展示录音分析结果。[谱面页面](https://pianoblox.com/sheets/this-is-what-winter-feels-like-jvke) · [逐音数据](https://pianoblox.com/generated/songs/this-is-what-winter-feels-like-jvke/hard.json)
