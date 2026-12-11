@@ -8,3 +8,4 @@
 !/src/**/*.py
 !/src/**/*.glsl
 !/docs/bilibili-preview.png
+!/docs/covers/*.jpg

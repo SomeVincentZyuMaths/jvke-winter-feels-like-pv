@@ -33,6 +33,14 @@ JVKE《this is what winter feels like》冬日编曲谱。V6.3 为 1920 × 1080�
 
 [下载 V6.3 成片、渲染素材和三款封面](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/tag/v6.3)
 
+## 投稿封面候选
+
+| 雪枝花 | 冬日编曲谱 | 唱片内页 |
+| :---: | :---: | :---: |
+| [![雪枝花封面预览](docs/covers/01-winter-bloom.jpg)](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/download/covers-v6.3/01-winter-bloom.jpg) | [![冬日编曲谱封面预览](docs/covers/02-arrangement.jpg)](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/download/covers-v6.3/02-arrangement.jpg) | [![唱片内页封面预览](docs/covers/03-record-sleeve.jpg)](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/download/covers-v6.3/03-record-sleeve.jpg) |
+
+点击预览可打开 1920 × 1080 原图。[封面 Release](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/tag/covers-v6.3)
+
 ## 公开钢琴谱如何体现在画面中
 
 看「高音区」和「低音区」行名下的小字。显示 **钢琴缩谱** 时，两行里的音条来自 PianoBlox Sheets 的 Hard 版钢琴改编谱。音条起点经过金色播放线时，相应琴键在右下角的小键盘上亮起；音条末端经过时，琴键松开。显示 **录音谐波** 时，这两行改为呈现从录音分析得到的音高变化。人声、贝斯、其余伴奏和鼓组各行也来自录音分析，底部的 192 根频谱柱则跟随立体声混音。
