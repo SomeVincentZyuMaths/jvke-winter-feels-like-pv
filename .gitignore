@@ -7,3 +7,4 @@
 !*.[mM][aA][rR][kK][dD][oO][wW][nN]
 !/src/**/*.py
 !/src/**/*.glsl
+!/docs/bilibili-preview.png

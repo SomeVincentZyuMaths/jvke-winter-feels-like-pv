@@ -1,5 +1,12 @@
 # JVKE · this is what winter feels like
 
+<table>
+  <tr>
+    <td width="78%"><a href="https://www.bilibili.com/video/BV1CrC4z3E53/"><img src="docs/bilibili-preview.png" alt="B 站播放画面：雪枝下的冬日编曲谱、节拍器与混音频谱"></a></td>
+    <td align="center"><a href="https://www.bilibili.com/video/BV1CrC4z3E53/"><img src="https://img.shields.io/badge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-%E6%92%AD%E6%94%BE%E8%A7%86%E9%A2%91-B74168?style=flat&amp;logo=bilibili&amp;logoColor=white" alt="在哔哩哔哩播放视频"></a></td>
+  </tr>
+</table>
+
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-326A91?logo=python&logoColor=white)](src/v6.3/render.py)
 [![uv](https://img.shields.io/badge/uv-56366E?logo=uv&logoColor=white)](src/v6.3/render.py)
 [![NumPy](https://img.shields.io/badge/NumPy-315B75?logo=numpy&logoColor=white)](src/v6.3/spectrum.py)
