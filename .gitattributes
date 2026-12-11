@@ -1,7 +1,8 @@
 * text=auto
 *.py text eol=lf
 *.glsl text eol=lf
-*.md text eol=lf
+*.[mM][dD] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false
+*.[mM][aA][rR][kK][dD][oO][wW][nN] text eol=lf linguist-language=Markdown linguist-detectable=true linguist-documentation=false
 .gitignore text eol=lf
 .gitattributes text eol=lf
 *.zip binary

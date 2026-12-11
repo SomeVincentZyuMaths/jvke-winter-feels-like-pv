@@ -161,7 +161,10 @@ class FoldingDesk(Folio):
                 self.named_pitch(high, 1, layout, ink[1])
             if lg > .20:
                 self.named_pitch(low, 2, layout, ink[2])
-        if ink[0] > .002:
+        self.vocal_words(t, layout, ink[0])
+
+    def vocal_words(self, t, layout, alpha):
+        if alpha > .002:
             scale = self.width / 1920.
             y = layout.y(0, 529)
             bottom = layout.tops[0] + layout.heights[0] - 1
@@ -170,8 +173,8 @@ class FoldingDesk(Folio):
             begin, end = np.searchsorted(self.word_starts, [t - 3.15, t], side="right")
             for onset, _, texture in self.word_labels[begin:end]:
                 x = 704 + (onset - t) * 174
-                alpha = (1. if abs(x - 704) < 80 else .80) * smooth((t - onset) / .065)
-                self.print(texture, x + 3, y, alpha * ink[0])
+                fade = (1. if abs(x - 704) < 80 else .80) * smooth((t - onset) / .065)
+                self.print(texture, x + 3, y, fade * alpha)
             self.ctx.scissor = None
 
     def render(self, t, length):
