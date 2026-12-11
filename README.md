@@ -33,6 +33,12 @@ JVKE《this is what winter feels like》冬日编曲谱。V6.3 为 1920 × 1080�
 
 [下载 V6.3 成片、渲染素材和三款封面](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/tag/v6.3)
 
+## B 站上传字幕
+
+[简体中文 SRT](subtitles/winter.zh-CN.srt) · [English SRT](subtitles/winter.en.srt)
+
+两份字幕共用逐句人声时间轴，每句从首词起音显示到末词唱完，含尾奏回声。下载对应语言的原始文件即可单独上传。恢复项目素材后，在仓库根目录执行 `uv run --python 3.12 src/v6.4/export_subtitles.py` 可重新生成。[导出脚本](src/v6.4/export_subtitles.py)
+
 ## 投稿封面候选
 
 | 雪枝花 | 冬日编曲谱 | 唱片内页 |

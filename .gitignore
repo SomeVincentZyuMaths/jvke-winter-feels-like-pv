@@ -10,4 +10,5 @@
 !/docs/bilibili-preview.png
 !/docs/covers/*.jpg
 !/docs/preview/*.webp
+!/subtitles/*.srt
 !/docs/platforms/*.svg
