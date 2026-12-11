@@ -1,0 +1,35 @@
+// -- type.vert
+uniform vec2 center, extent, pivot;
+uniform float depth, tilt, roll;
+out vec2 uv;
+void main() {
+    const vec2 corners[4] = vec2[4](vec2(0,0),vec2(1,0),vec2(0,1),vec2(1,1));
+    uv = corners[gl_VertexID];
+    vec2 p = (uv-.5)*extent;
+    vec2 v = center-pivot + vec2(p.x*cos(tilt),p.y);
+    float w = depth - p.x*sin(tilt)/1400.;
+    v = mat2(cos(roll),sin(roll),-sin(roll),cos(roll))*v;
+    vec2 optical = vec2(pivot.x/960.-1.,1.-pivot.y/540.);
+    gl_Position=vec4(optical*w + vec2(v.x/960.,-v.y/540.),0.,w);
+}
+
+// -- type.frag
+uniform sampler2D mask;
+uniform vec3 ink;
+uniform vec2 texel;
+uniform float opacity, speed;
+in vec2 uv;
+out vec4 color;
+void main() {
+    float a=texture(mask,uv).r;
+    vec2 kernel=texel*2.;
+    float side=max(max(texture(mask,uv+vec2(kernel.x,0)).r,texture(mask,uv-vec2(kernel.x,0)).r),
+                   max(texture(mask,uv+vec2(0,kernel.y)).r,texture(mask,uv-vec2(0,kernel.y)).r));
+    float halo=max(0., side-a)*.50;
+    vec2 slip=texel*vec2(6.,1.8)*speed;
+    float trail=texture(mask,uv-slip).r*speed*.30*(1.-a);
+    float alpha=a+trail*(1.-a)+halo*(1.-a)*(1.-trail);
+    vec3 premul=ink*a+vec3(.29,.48,.59)*trail*(1.-a)
+                    +vec3(.86,.92,.94)*halo*(1.-a)*(1.-trail);
+    color=vec4(premul/max(alpha,.0001),alpha*opacity);
+}

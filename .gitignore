@@ -1,0 +1,12 @@
+# Use an allowlist so original media and render products stay in Releases.
+/*
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/README.md
+!/src/
+/src/**
+!/src/**/
+!/src/**/*.py
+!/src/**/*.glsl
+!/src/**/*.md
