@@ -1,5 +1,19 @@
 # JVKE · this is what winter feels like
 
+## B 站投稿简介
+
+```text
+把 JVKE 的《this is what winter feels like》做成了一张会动的冬日编曲谱。第一句「I’m cold」响起时，可以留意歌词下方的贝斯和鼓点。192 根频谱柱跟着音乐起伏，英中双语歌词在句尾从镜头中央穿过。
+
+原曲 / 演唱：JVKE《this is what winter feels like》
+中文译词：她曾踏月而去
+钢琴扒谱：采用 PianoBlox Sheets 发布的 Hard 版逐音文件，五段共 1,007 个音符与录音对齐。
+扒谱文件：https://pianoblox.com/generated/songs/this-is-what-winter-feels-like-jvke/hard.json
+GitHub 项目仓库：https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv
+
+原曲、录音、译词、封面美术和钢琴改编谱的版权归各自原作者或权利人所有。
+```
+
 JVKE《this is what winter feels like》冬日编曲谱。V6.3 为 1920 × 1080、30 fps、03:17.28 的双语歌词 PV，含折叠音轨、逐词高亮、192 频带和视觉节拍器。
 
 [下载 V6.3 成片、渲染素材和三款封面](https://github.com/SomeVincentZyuMaths/jvke-winter-feels-like-pv/releases/tag/v6.3)
