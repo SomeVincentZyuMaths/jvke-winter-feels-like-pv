@@ -1,5 +1,13 @@
 # JVKE · this is what winter feels like
 
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-326A91?logo=python&logoColor=white)](src/v6.3/render.py)
+[![uv](https://img.shields.io/badge/uv-56366E?logo=uv&logoColor=white)](src/v6.3/render.py)
+[![NumPy](https://img.shields.io/badge/NumPy-315B75?logo=numpy&logoColor=white)](src/v6.3/spectrum.py)
+[![OpenGL · ModernGL / GLSL](https://img.shields.io/badge/OpenGL-ModernGL%20%2F%20GLSL-365966?logo=opengl&logoColor=white)](src/v6.3/instruments.glsl)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-306942?logo=ffmpeg&logoColor=white)](src/v5.6/render.py)
+
+这支 PV 用 Python 逐帧生成，uv 管理脚本依赖。NumPy 把立体声混音分析成 192 个频带，Pillow 将中英文歌词绘成字形纹理。ModernGL 调用 OpenGL，由 GLSL 着色器绘制谱面、频谱柱和歌词穿镜动画。最后由 FFmpeg 编码画面并合入原曲音轨。
+
 ## B 站投稿简介
 
 ```text
